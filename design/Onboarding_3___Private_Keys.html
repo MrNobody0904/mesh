@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onboarding 3 — MeshConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4472c53265827c56===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D9461F',
+        'connected': '#4F6B3A',
+        'ink': '#1A1A17',
+        'ink-secondary': '#6B685E',
+        'light-background': '#F4F1EA',
+        'light-on-background': '#1A1A17',
+        'light-surface': '#FBFAF6',
+        'light-on-surface': '#1A1A17',
+        'light-border': '#D9D4C7',
+        'dark-background': '#121210',
+        'dark-on-background': '#ECE8DD',
+        'dark-surface': '#1A1A17',
+        'dark-on-surface': '#ECE8DD',
+        'dark-border': '#2C2A25',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'page-margin': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'meta': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-medium': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'meta-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '400' }],
+        'meta-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;family=DM+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-screen bg-light-background text-light-on-background flex flex-col justify-between max-w-md mx-auto px-page-margin pt-6 pb-8">
+
+    <!-- Top Brand Header -->
+    <header class="flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <svg class="w-5 h-5 text-light-on-background shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M5 18a13 13 0 0 1 13-13"></path>
+          <path d="M9 18a9 9 0 0 1 9-9"></path>
+          <path d="M13 18a5 5 0 0 1 5-5"></path>
+        </svg>
+        <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-background">MeshConnect</span>
+      </div>
+      <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary">OFFLINE MESH</span>
+    </header>
+
+    <!-- Center Illustration & Editorial Copy -->
+    <main class="flex flex-col gap-10 my-auto py-8">
+      <!-- Minimal key-stay-on-phone line diagram -->
+      <div class="w-full py-4">
+        <svg viewBox="0 0 320 150" class="w-full h-auto" role="img" aria-label="Line diagram showing local device keys sealed on each phone with an encrypted link between them">
+          <!-- Outer device boundary frames -->
+          <rect x="34" y="34" width="60" height="84" rx="6" fill="#FBFAF6" stroke="#1A1A17" stroke-width="1.5"></rect>
+          <rect x="226" y="34" width="60" height="84" rx="6" fill="#FBFAF6" stroke="#1A1A17" stroke-width="1.5"></rect>
+
+          <!-- Key symbols inside each phone -->
+          <circle cx="64" cy="68" r="7" fill="none" stroke="#D9461F" stroke-width="1.5"></circle>
+          <line x1="64" y1="75" x2="64" y2="90" stroke="#D9461F" stroke-width="1.5" stroke-linecap="round"></line>
+          <line x1="64" y1="84" x2="70" y2="84" stroke="#D9461F" stroke-width="1.5" stroke-linecap="round"></line>
+
+          <circle cx="256" cy="68" r="7" fill="none" stroke="#1A1A17" stroke-width="1.5"></circle>
+          <line x1="256" y1="75" x2="256" y2="90" stroke="#1A1A17" stroke-width="1.5" stroke-linecap="round"></line>
+          <line x1="256" y1="84" x2="262" y2="84" stroke="#1A1A17" stroke-width="1.5" stroke-linecap="round"></line>
+
+          <!-- Encrypted packet line between phones -->
+          <line x1="94" y1="76" x2="226" y2="76" stroke="#D9461F" stroke-width="1.5" stroke-dasharray="4 4"></line>
+          <circle cx="160" cy="76" r="3.5" fill="#D9461F"></circle>
+
+          <!-- Mono labels -->
+          <text x="64" y="136" text-anchor="middle" fill="#1A1A17" font-family="JetBrains Mono, monospace" font-size="11">LOCAL KEY</text>
+          <text x="256" y="136" text-anchor="middle" fill="#6B685E" font-family="JetBrains Mono, monospace" font-size="11">PEER KEY</text>
+        </svg>
+      </div>
+
+      <!-- Left-Aligned Serif Headline & Body -->
+      <div class="flex flex-col gap-3">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-background text-balance">
+          Private by design, keys stay on your phone
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary text-pretty max-w-prose">
+          No accounts, no servers. Your identity key never leaves your device, and you can verify contacts in person.
+        </p>
+      </div>
+    </main>
+
+    <!-- Bottom Controls: 3-dash indicator, Continue button, Skip link -->
+    <footer class="flex flex-col gap-5">
+      <div class="flex items-center gap-2" aria-label="Slide 3 of 3">
+        <span class="w-6 h-0.5 bg-light-border"></span>
+        <span class="w-6 h-0.5 bg-light-border"></span>
+        <span class="w-6 h-0.5 bg-ink" aria-current="step"></span>
+      </div>
+
+      <div class="flex flex-col items-center gap-3">
+        <!-- COMPONENT: button-primary -->
+        <a href="../nearby-mesh/NearbyMesh.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-4 py-3 rounded bg-ink text-light-surface border border-ink hover:opacity-90 active:opacity-80 transition-opacity duration-state-change ease-state-change">
+          <span data-design-text-token="label-md" class="font-body text-label-md">Continue</span>
+        </a>
+
+        <a href="../nearby-mesh/NearbyMesh.html" class="py-1 text-ink-secondary hover:text-light-on-background transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-body text-label-md">Skip</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

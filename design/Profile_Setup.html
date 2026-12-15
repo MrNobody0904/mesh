@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Setup — MeshConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4472c53265827c56===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D9461F',
+        'connected': '#4F6B3A',
+        'ink': '#1A1A17',
+        'ink-secondary': '#6B685E',
+        'light-background': '#F4F1EA',
+        'light-on-background': '#1A1A17',
+        'light-surface': '#FBFAF6',
+        'light-on-surface': '#1A1A17',
+        'light-border': '#D9D4C7',
+        'dark-background': '#121210',
+        'dark-on-background': '#ECE8DD',
+        'dark-surface': '#1A1A17',
+        'dark-on-surface': '#ECE8DD',
+        'dark-border': '#2C2A25',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'page-margin': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'meta': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-medium': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'meta-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '400' }],
+        'meta-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;family=DM+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-screen bg-light-background text-light-on-background flex flex-col max-w-md mx-auto">
+
+    <!-- Contextual Header -->
+    <header class="px-page-margin pt-4 pb-3 border-b border-light-border flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="../onboarding-3/Onboarding3.html" aria-label="Back to onboarding" class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-surface text-light-on-surface border border-light-border hover:border-ink transition-colors duration-state-change shrink-0">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"></path>
+          </svg>
+        </a>
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-light-on-background shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 18a13 13 0 0 1 13-13"></path>
+            <path d="M9 18a9 9 0 0 1 9-9"></path>
+            <path d="M13 18a5 5 0 0 1 5-5"></path>
+          </svg>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-background">MeshConnect</span>
+        </div>
+      </div>
+      <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary">LOCAL IDENTITY</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-6 pb-8 flex flex-col justify-between gap-8">
+      <div class="flex flex-col gap-6">
+
+        <!-- Serif Title -->
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-background text-balance">
+          Who are you on the mesh?
+        </h1>
+
+        <!-- Monogram Avatar & Display Name -->
+        <section aria-label="Identity details" class="flex items-center gap-4">
+          <div id="monogram-circle" aria-label="Monogram avatar" class="w-14 h-14 rounded-full bg-light-surface border border-ink flex items-center justify-center shrink-0">
+            <span id="monogram-initials" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">CL</span>
+          </div>
+
+          <!-- COMPONENT: input-field-text -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex-1 flex flex-col gap-1.5 min-w-0">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-background">Display name</span>
+            <input id="display-name-input" type="text" value="Clara Lindqvist" placeholder="Name or callsign" class="w-full rounded bg-light-surface border border-light-border px-3 py-2.5 font-body text-body-md text-light-on-background placeholder:text-ink-secondary focus:outline-none focus:border-ink focus:ring-0">
+          </label>
+        </section>
+
+        <!-- Read-only Device ID Block -->
+        <section aria-label="Device fingerprint" class="rounded bg-light-surface border border-light-border p-4 flex flex-col gap-2">
+          <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary">YOUR DEVICE ID</span>
+          <p data-design-text-token="meta-md" class="font-meta text-meta-md uppercase text-light-on-surface tabular-nums">
+            7F3A 91C2 E04B 58D6
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary text-pretty">
+            Generated on this phone. Others verify you with this.
+          </p>
+        </section>
+
+        <!-- Permissions Note -->
+        <section aria-label="Required permissions" class="flex flex-col gap-2.5">
+          <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary">PERMISSIONS NEEDED</span>
+          <!-- COMPONENT: list-two-line -->
+          <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="divide-y divide-light-border border-y border-light-border">
+            <li class="py-3 flex flex-col gap-0.5">
+              <span data-design-text-token="body-medium" class="font-body text-body-medium text-light-on-background">Bluetooth</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary">Discovers and exchanges packets with nearby handsets.</span>
+            </li>
+            <li class="py-3 flex flex-col gap-0.5">
+              <span data-design-text-token="body-medium" class="font-body text-body-medium text-light-on-background">Nearby devices</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary">Establishes direct Wi-Fi links for multi-hop relay.</span>
+            </li>
+            <li class="py-3 flex flex-col gap-0.5">
+              <span data-design-text-token="body-medium" class="font-body text-body-medium text-light-on-background">Notifications</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary">Alerts you when an offline message or SOS arrives.</span>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+
+      <!-- Primary Action -->
+      <div class="pt-2">
+        <!-- COMPONENT: button-primary -->
+        <a href="../nearby-mesh/NearbyMesh.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-4 py-3 rounded bg-ink text-light-surface border border-ink hover:opacity-90 active:opacity-80 transition-opacity duration-state-change ease-state-change">
+          <span data-design-text-token="label-md" class="font-body text-label-md">Create identity</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var input = document.getElementById('display-name-input');
+      var initialsEl = document.getElementById('monogram-initials');
+      if (!input || !initialsEl) return;
+      input.addEventListener('input', function () {
+        var parts = input.value.trim().split(/\s+/).filter(Boolean);
+        var initials = '';
+        if (parts.length === 1) {
+          initials = parts[0].slice(0, 2).toUpperCase();
+        } else if (parts.length >= 2) {
+          initials = (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+        }
+        initialsEl.textContent = initials || 'MC';
+      });
+    })();
+  </script>
+
+
+</body></html>

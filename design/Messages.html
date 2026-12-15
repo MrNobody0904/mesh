@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages — MeshConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4472c53265827c56===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D9461F',
+        'connected': '#4F6B3A',
+        'ink': '#1A1A17',
+        'ink-secondary': '#6B685E',
+        'light-background': '#F4F1EA',
+        'light-on-background': '#1A1A17',
+        'light-surface': '#FBFAF6',
+        'light-on-surface': '#1A1A17',
+        'light-border': '#D9D4C7',
+        'dark-background': '#121210',
+        'dark-on-background': '#ECE8DD',
+        'dark-surface': '#1A1A17',
+        'dark-on-surface': '#ECE8DD',
+        'dark-border': '#2C2A25',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'page-margin': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'meta': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-medium': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'meta-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '400' }],
+        'meta-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;family=DM+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-screen bg-light-background text-light-on-background flex flex-col max-w-md mx-auto">
+
+    <!-- App Header -->
+    <header class="px-page-margin pt-4 pb-3 border-b border-light-border flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <svg class="w-5 h-5 text-light-on-background shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M5 18a13 13 0 0 1 13-13"></path>
+          <path d="M9 18a9 9 0 0 1 9-9"></path>
+          <path d="M13 18a5 5 0 0 1 5-5"></path>
+        </svg>
+        <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-background">MeshConnect</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-connected shrink-0" aria-hidden="true"></span>
+        <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary tabular-nums">6 PEERS · BLE+WIFI</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-6 pb-8 flex flex-col gap-6">
+
+      <!-- Screen Title & New Message -->
+      <div class="flex items-end justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-background">Messages</h1>
+          <p data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary tabular-nums">3 UNREAD · OFFLINE RELAY</p>
+        </div>
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="New message" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface text-light-on-surface border border-light-border hover:border-ink transition-colors duration-state-change ease-state-change shrink-0">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Filter Input -->
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+        <span class="sr-only font-body text-label-md" data-design-text-token="label-md">Filter conversations</span>
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="absolute left-3 text-ink-secondary pointer-events-none">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+          </span>
+          <input type="search" placeholder="Filter by name or device ID" class="w-full rounded bg-light-surface border border-light-border pl-9 pr-3 py-2.5 font-body text-body-md text-light-on-background placeholder:text-ink-secondary focus:outline-none focus:border-ink focus:ring-0">
+        </div>
+      </label>
+
+      <!-- Conversations List -->
+      <!-- COMPONENT: list-two-line -->
+      <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="divide-y divide-light-border border-y border-light-border">
+        <li>
+          <a href="../chat-thread/ChatThread.html" class="py-4 flex items-start justify-between gap-4 hover:bg-light-surface transition-colors duration-state-change">
+            <div class="flex flex-col gap-1 min-w-0">
+              <div class="flex items-center gap-2">
+                <span data-design-text-token="body-medium" class="font-body text-body-medium text-light-on-background">Elena Rostova</span>
+                <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary">1 HOP</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary text-pretty">Water cache at Mile 14 is full. Heading down the switchbacks now.</p>
+            </div>
+            <div class="flex flex-col items-end gap-1.5 shrink-0">
+              <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary tabular-nums">14:22</span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+                <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink tabular-nums">2</span>
+              </span>
+            </div>
+          </a>
+        </li>
+
+        <li>
+          <a href="../chat-thread/ChatThread.html" class="py-4 flex items-start justify-between gap-4 hover:bg-light-surface transition-colors duration-state-change">
+            <div class="flex flex-col gap-1 min-w-0">
+              <div class="flex items-center gap-2">
+                <span data-design-text-token="body-medium" class="font-body text-body-medium text-light-on-background">Basecamp Relay</span>
+                <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary">CHANNEL · 1 HOP</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary text-pretty">Generator fuel check complete. Radio watch shifts at 18:00.</p>
+            </div>
+            <div class="flex flex-col items-end gap-1.5 shrink-0">
+              <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary tabular-nums">13:48</span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+                <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink tabular-nums">1</span>
+              </span>
+            </div>
+          </a>
+        </li>
+
+        <li>
+          <a href="../chat-thread/ChatThread.html" class="py-4 flex items-start justify-between gap-4 hover:bg-light-surface transition-colors duration-state-change">
+            <div class="flex flex-col gap-1 min-w-0">
+              <div class="flex items-center gap-2">
+                <span data-design-text-token="body-medium" class="font-body text-body-medium text-light-on-background">Sora Takahashi</span>
+                <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary">2 HOPS</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary text-pretty">Relayed via Elena: fog rolling in on the north ridge, visibility 40m.</p>
+            </div>
+            <div class="flex flex-col items-end gap-1.5 shrink-0">
+              <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary tabular-nums">12:15</span>
+            </div>
+          </a>
+        </li>
+
+        <li>
+          <a href="../chat-thread/ChatThread.html" class="py-4 flex items-start justify-between gap-4 hover:bg-light-surface transition-colors duration-state-change">
+            <div class="flex flex-col gap-1 min-w-0">
+              <div class="flex items-center gap-2">
+                <span data-design-text-token="body-medium" class="font-body text-body-medium text-light-on-background">Marcus Vance</span>
+                <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary">1 HOP</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary text-pretty">Copy that, keeping BLE relay active on channel 4.</p>
+            </div>
+            <div class="flex flex-col items-end gap-1.5 shrink-0">
+              <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary tabular-nums">11:04</span>
+            </div>
+          </a>
+        </li>
+
+        <li>
+          <a href="../chat-thread/ChatThread.html" class="py-4 flex items-start justify-between gap-4 hover:bg-light-surface transition-colors duration-state-change">
+            <div class="flex flex-col gap-1 min-w-0">
+              <div class="flex items-center gap-2">
+                <span data-design-text-token="body-medium" class="font-body text-body-medium text-light-on-background">Tomasz Kowalski</span>
+                <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary">2 HOPS</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink-secondary text-pretty">Reached the lower meadow. Battery at 62%.</p>
+            </div>
+            <div class="flex flex-col items-end gap-1.5 shrink-0">
+              <span data-design-text-token="meta-sm" class="font-meta text-meta-sm uppercase text-ink-secondary tabular-nums">09:30</span>
+            </div>
+          </a>
+        </li>
+      </ul>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Primary navigation" class="sticky bottom-0 z-10 bg-light-background border-t border-light-border px-page-margin py-3.5 flex items-center justify-between">
+      <a href="Messages.html" aria-current="page" class="pb-1 border-b-2 border-accent text-light-on-background inline-flex items-center gap-1.5 transition-colors duration-state-change">
+        <span data-design-text-token="label-md" class="font-body text-label-md">Messages</span>
+        <span class="w-1.5 h-1.5 rounded-full bg-accent" aria-label="Unread messages"></span>
+      </a>
+      <a href="../nearby-mesh/NearbyMesh.html" class="pb-1 border-b-2 border-transparent text-ink-secondary hover:text-light-on-background transition-colors duration-state-change">
+        <span data-design-text-token="label-md" class="font-body text-label-md">Nearby</span>
+      </a>
+      <a href="../sos/Sos.html" class="pb-1 border-b-2 border-transparent text-ink-secondary hover:text-light-on-background transition-colors duration-state-change">
+        <span data-design-text-token="label-md" class="font-body text-label-md">SOS</span>
+      </a>
+    </nav>
+
+  </div>
+
+
+</body></html>

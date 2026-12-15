@@ -1,0 +1,6 @@
+{
+  "name": "MeshConnect",
+  "description": "Offline peer-to-peer mesh messaging and emergency SOS relay without cell signal or servers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

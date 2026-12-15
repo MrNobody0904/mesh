@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="mesh_keystore_prefs.xml" />
+    <exclude domain="database" path="meshconnect_local.db" />
+    <exclude domain="database" path="meshconnect_local.db-wal" />
+    <exclude domain="database" path="meshconnect_local.db-shm" />
+    <exclude domain="file" path="attachments/" />
+</full-backup-content>
